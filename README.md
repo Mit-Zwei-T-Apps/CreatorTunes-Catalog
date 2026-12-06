@@ -1,6 +1,6 @@
 # CreatorTunes-Catalog
 
-Catalog for the app [Creator Tunes](../CreatorTunes). It only contains information about songs from the YouTube Audio Library (title, artist, genre, mood, length) – **no audio files**.
+Catalog for the app [Creator Tunes](https://github.com/Mit-Zwei-T-Apps/CreatorTunes). It only contains information about songs from the YouTube Audio Library (title, artist, genre, mood, length) – **no audio files**.
 
 ## Adding a song
 
