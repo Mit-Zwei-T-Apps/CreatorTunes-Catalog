@@ -1,4 +1,6 @@
 {
   "version": 1,
-  "songs": []
+  "songs": [
+    { "id": "neffex-statement", "title": "Statement", "artist": "NEFFEX", "genre": "Alternative & Punk", "mood": "Angry", "length": "3:06" }
+  ]
 }
