@@ -1,0 +1,28 @@
+name: Suggest a song
+description: A song from the YouTube Audio Library is missing in the catalog
+title: "Suggest a song: "
+labels: ["song-suggestion"]
+body:
+  - type: input
+    id: song-title
+    attributes:
+      label: Title
+    validations:
+      required: true
+  - type: input
+    id: artist
+    attributes:
+      label: Artist
+  - type: input
+    id: genre
+    attributes:
+      label: Genre
+  - type: input
+    id: mood
+    attributes:
+      label: Mood
+  - type: input
+    id: length
+    attributes:
+      label: Length
+      placeholder: "2:31"
